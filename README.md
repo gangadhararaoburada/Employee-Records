@@ -67,8 +67,8 @@ The main purpose of this project is to maintain the employee records
  - **Example**: http://localhost:8080/employees/3
 
 ## Technologies & Tools Used
-1.Java 21
-2.Spring Boot
-3.Postman
-4.Apache Maven
-5.Visual Studio Code
+1. Java 21  
+2. Spring Boot  
+3. Postman  
+4. Apache Maven  
+5. Visual Studio Code  
