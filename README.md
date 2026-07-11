@@ -28,4 +28,47 @@ The main purpose of this project is to maintain the employee records
  - EmployeeRepository.java --> This file for the maintaining the data abstraction which hides the critical information and shows the essential information of the employees.
  - EmployeeService.java --> This file contains the main logic to storing the all employee records, adding the new employee, data modifying and manipulating of the employees.
 
-8.setup the vs code for 
+8.Setup the vs code and open the terminal, enter the below two commands to start the server.
+ - mvn clean install
+ - mvn spring-boot:run
+
+9.Download and install postman tool for API testing and test the project through the provided API End Points and the server link: http://localhost:8080/employees
+
+## API End Points
+1.Get all Employees
+ - GET http://localhost:8080/employees
+
+2.Get Employee by ID
+ - GET http://localhost:8080/employees/{empID}
+ - **Example**: http://localhost:8080/employees/1
+
+3.Add New Employee
+ - POST http://localhost:8080/employees
+ - **Header**: Content-Type: application/json
+ - **Example JSON Body**:  
+{  
+  "name": "Harsha"  
+  "email": "harshajana.ed@gmail.com",  
+  "department": "Testing",  
+  "salary": 37000  
+}
+
+4.Update the Employee
+ - PUT http://localhost:8080/employees/{empID}
+ - **Header**: Content-Type: application/json
+ - **Example JSON Body**:  
+{
+  "department": "QA",
+  "salary": 40000
+}
+
+5.Delete Employee
+ - DELETE http://localhost:8080/employees/{empID}
+ - **Example**: http://localhost:8080/employees/3
+
+## Technologies & Tools Used
+1.Java 21
+2.Spring Boot
+3.Postman
+4.Apache Maven
+5.Visual Studio Code
